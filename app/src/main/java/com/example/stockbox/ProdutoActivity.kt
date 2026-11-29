@@ -28,7 +28,10 @@ class ProdutoActivity : AppCompatActivity() {
         binding.btVoltar.setOnClickListener { voltar() }
     }
 
-    private fun cadastarProduto() {}
+    private fun cadastarProduto() {
+        val telaCadastroProduto = Intent(this, TelaCadastroProdutoActivity::class.java)
+        startActivity(telaCadastroProduto)
+    }
     private fun entradaProduto() {
         val telaEntradaProduto = Intent(this, EntradaProdutoActivity::class.java)
         startActivity(telaEntradaProduto)
