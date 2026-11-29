@@ -37,7 +37,7 @@ class InicialActivity : AppCompatActivity() {
     }
 
     private fun sair() {
-        finishAffinity()
+        finish()
     }
 
 

@@ -16,8 +16,8 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         Handler(Looper.getMainLooper()).postDelayed({
-            val telaInicial = Intent(this, InicialActivity::class.java)
-            startActivity(telaInicial)
+            val telaLogin = Intent(this, LoginActivity::class.java)
+            startActivity(telaLogin)
             finish()
         },3000)
 
