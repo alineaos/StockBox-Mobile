@@ -298,7 +298,7 @@ fun FluxoStockBox(
 @Composable
 fun LogoStockBox() {
     Image(
-        painter = painterResource(id = R.drawable.logostockbox),
+        painter = painterResource(id = R.drawable.logostockboxremovebg),
         contentDescription = "Logo StockBox",
         contentScale = ContentScale.Fit,
         modifier = Modifier
