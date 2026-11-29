@@ -33,7 +33,10 @@ class ProdutoActivity : AppCompatActivity() {
         val telaEntradaProduto = Intent(this, EntradaProdutoActivity::class.java)
         startActivity(telaEntradaProduto)
     }
-    private fun saidaProduto() {}
+    private fun saidaProduto() {
+        val telaSaidaProduto = Intent(this, ProdutoSaidaActivity::class.java)
+        startActivity(telaSaidaProduto)
+    }
     private fun contagemProduto() {
         val telaContagem = Intent(this, ContagemActivity::class.java)
         startActivity(telaContagem)
