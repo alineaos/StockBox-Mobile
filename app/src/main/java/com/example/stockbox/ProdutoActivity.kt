@@ -24,7 +24,6 @@ class ProdutoActivity : AppCompatActivity() {
         binding.btCadastrar.setOnClickListener { cadastarProduto() }
         binding.btEntrada.setOnClickListener { entradaProduto() }
         binding.btSaida.setOnClickListener { saidaProduto() }
-        binding.btContagem.setOnClickListener { contagemProduto() }
         binding.btVoltar.setOnClickListener { voltar() }
     }
 
@@ -39,10 +38,6 @@ class ProdutoActivity : AppCompatActivity() {
     private fun saidaProduto() {
         val telaSaidaProduto = Intent(this, ProdutoSaidaActivity::class.java)
         startActivity(telaSaidaProduto)
-    }
-    private fun contagemProduto() {
-        val telaContagem = Intent(this, ContagemActivity::class.java)
-        startActivity(telaContagem)
     }
     private fun voltar() {
         finish()

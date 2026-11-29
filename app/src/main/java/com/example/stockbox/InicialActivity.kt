@@ -31,7 +31,10 @@ class InicialActivity : AppCompatActivity() {
         startActivity(telaProduto)
     }
 
-    private fun telaRelatorios() {}
+    private fun telaRelatorios() {
+        val telaRelatorio = Intent(this, RelatorioActivity::class.java)
+        startActivity(telaRelatorio)
+    }
 
     private fun sair() {
         finishAffinity()
